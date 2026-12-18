@@ -1,4 +1,4 @@
-![Security & IaC Validation](https://github.com/uncledrey007-lab/secure-ingestion-project/actions/workflows/ci.yml/badge.svg?branch=main)
+![Security & IaC Validation](https://github.com/uncledrey007-lab/secure-ingestion-project/actions/workflows/ci.yml/badge.svg?event=push)
 
 # Secure & Cost-Optimized GCS Document Ingestion Pipeline
 
